@@ -150,6 +150,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Herald Rules for GitHub: Add Subscribers, Assignees, Labels, and More to Your PR](https://github.com/gagoar/use-herald-action)
 - [GitHub Codeowners Validator](https://github.com/mszostok/codeowners-validator) - Ensures the correctness of your GitHub CODEOWNERS file. It supports public and private GitHub repositories and also GitHub Enterprise installations.
 - [Copybara Action](https://github.com/olivr/copybara-action) - Move and transform code between repositories (ideal to maintain several repos from one monorepo).
+- [GitHubbot](https://github.com/Arbeit2025/githubbot) - Automate repository housekeeping with a standard set of workflows (issue triage, PR labeling, stale issues, Dependabot auto-merge) and a one-shot installer.
 
 ### Collection of Actions
 

@@ -536,6 +536,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 ### Database
 
 - [Setup Cassandra Schema](https://github.com/fabasoad/setup-cassandra-action) - Running scripts from the provided folder on top of Cassandra cluster.
+- [ZeroLock SQL Migration Audit](https://github.com/z121245017-ai/zerolock-mcp) - Audit PostgreSQL and MySQL migrations for exclusive lock queues and full table rewrites in pull requests.
 
 ### Networking
 

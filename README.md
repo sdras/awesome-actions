@@ -543,6 +543,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 
 ### Localization
 
+- [German Impressum & DSGVO Check (§ 5 DDG)](https://github.com/Rage47/naturespen-dach-lint) - Zero-dependency composite Action auditing German `/de/` routes and static builds for § 5 DDG Impressum links, Datenschutz links, outdated § 5 TMG citations, and English cookie-banner leaks.
 - [Find and automatically fix typos and grammar issues in your code](https://github.com/sobolevn/misspell-fixer-action)
 - [Translation](https://github.com/fabasoad/translation-action) - Translate text from any language to any language.
 

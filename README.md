@@ -330,6 +330,8 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Publishing code coverage to CodeClimate](https://github.com/paambaati/codeclimate-action)
 - [Update repository go report card](https://github.com/creekorful/goreportcard-action)
 
+- [Proofline Acceptance Gate](https://github.com/Optitransfer/proofline) - Re-runs task-specific acceptance checks on pull requests and produces sanitized evidence receipts.
+
 ### Dynamic Analysis
 
 - [Run Gofmt to check Golang code formatting](https://github.com/Jerome1337/gofmt-action)

@@ -536,6 +536,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 ### Database
 
 - [Setup Cassandra Schema](https://github.com/fabasoad/setup-cassandra-action) - Running scripts from the provided folder on top of Cassandra cluster.
+- [Scan Postgres Migrations for Lock-Heavy SQL (migsafe)](https://github.com/hamarshehmhmd/migsafe) - Flags migration patterns that block writes, with safer rewrites.
 
 ### Networking
 

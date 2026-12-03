@@ -520,6 +520,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Compile, Deploy and Run Kubeflow Pipeline](https://github.com/NikeNano/kubeflow-github-action)
 - [Automatically Dockerize A Data-Science Repo As A Jupyter Server](https://github.com/jupyterhub/repo2docker-action)
 - [Azure Machine Learning With GitHub Actions](https://github.com/machine-learning-apps/ml-template-azure)
+- [Release Gate for Model Evals](https://github.com/zuhalsicim/release-gate) - Paired exact sign-test and Tango score-interval CI gate for LLM evaluations (returns ship, hold, or cannot tell).
 
 ### Build
 

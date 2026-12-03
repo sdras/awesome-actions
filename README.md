@@ -510,6 +510,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GitHub Actions for mdBook](https://github.com/peaceiris/actions-mdbook)
 - [Setup Mint](https://github.com/fabasoad/setup-mint-action) - Setup Mint (programming language for writing single page applications).
 - [Gatsby AWS S3 Deployment](https://github.com/jonelantha/gatsby-s3-action) - Deploy Gatsby to S3 (supports CloudFront).
+- [DemoCI Product Tours and Videos](https://github.com/devansh2396/democi) - Compile Playwright flows into interactive HTML tours, auto-zoom MP4 demos, and Markdown docs.
 
 ### Machine Learning Ops
 

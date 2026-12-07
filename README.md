@@ -322,6 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+- [Mcpsheriff Security Auditor](https://github.com/normahubcc/mcpsheriff) - Zero-LLM security and conformance auditor for MCP servers, IDE configs, AI skills and hooks, OAuth 2.1, OWASP MCP, SARIF, HTML report, and PR comments.
 
 #### Code Coverage
 

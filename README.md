@@ -329,6 +329,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Send your code coverage to codecov.io](https://github.com/codecov/codecov-action)
 - [Publishing code coverage to CodeClimate](https://github.com/paambaati/codeclimate-action)
 - [Update repository go report card](https://github.com/creekorful/goreportcard-action)
+- [Sovereign Compliance & FinOps Gate](https://github.com/pjrpjr/sovereign-verify-action) - Zero-dependency pure Python stdlib CI/CD gate for 10 US/EU regulatory & DevSecOps cliffs (EU AI Act Annex IV, EU DORA RoI, EU NIS2 24h, EU CRA SBOM, EU CBAM, US SEC Cyber 8-K, OBBBA 48E, EU PPWR PFAS, HIPAA NSA, and Datadog-to-MetricsQL) with Ed25519 signing.
 
 ### Dynamic Analysis
 

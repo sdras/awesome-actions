@@ -262,6 +262,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GraphQL Inspector Action](https://github.com/kamilkisiela/graphql-inspector)
 - [PowerShell static analysis with PSScriptAnalyzer](https://github.com/devblackops/github-action-psscriptanalyzer)
 - [Run tfsec, with reviewdog output on the PR](https://github.com/reviewdog/action-tfsec)
+- [EN 16931 E-Invoice Validator Action](https://github.com/francis-lhj1994/einvoice-validator-action) - Validate European XRechnung, Factur-X, ZUGFeRD, and Peppol XML e-invoices in CI.
 
 #### Testing
 

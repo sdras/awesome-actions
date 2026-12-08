@@ -377,6 +377,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Annotate a GitHub Pull Request Based on a Checkstyle XML-Report](https://github.com/staabm/annotate-pull-request-from-checkstyle)
 - [Pull Request Stats](https://github.com/flowwer-dev/pull-request-stats) -  Print relevant stats about reviewers.
 - [Pull Request Description Enforcer](https://github.com/derkinderfietsen/pr-description-enforcer) - Enforces description on pull requests.
+- [AdaptOrch PR Diff Guard & Evidence](https://github.com/dmae97/adaptorch-action) - Guard AI coding agent PRs (Claude Code, Cursor, Copilot) with PR size badges, 0-test edit notices, leaked-secret blocking, and one sticky PR comment without an API key.
 
 ### GitHub Pages
 

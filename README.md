@@ -281,6 +281,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 
 - [PHP Coding Standards Fixer Action](https://github.com/OskarStark/php-cs-fixer-ga)
 - [Runs Hadolint against a Dockerfile within a repository](https://github.com/burdzwastaken/hadolint-action)
+- [droast - Dockerfile linter with 102 rules, CVE scanning via Trivy/Grype, EOL detection, and supply-chain checks](https://github.com/immanuwell/dockerfile-roast)
 - [Run ESLint, with reviewdog output on the PR](https://github.com/reviewdog/action-eslint)
 - [JavaScript-based linter for \*.workflow files](https://github.com/OmarTawfik/github-actions-js)
 - [Lint terraform files using tflint, with reviewdog output on the PR](https://github.com/reviewdog/action-tflint)

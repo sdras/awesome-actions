@@ -309,6 +309,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Run sqlcheck on the PR to identifies anti-patterns in SQL queries](https://github.com/yokawasa/action-sqlcheck)
 - [Validate Fastlane Supply Metadata Against the Play Store Guidelines](https://github.com/ashutoshgngwr/validate-fastlane-supply-metadata)
 - [Run Golint to lint your Golang code](https://github.com/Jerome1337/golint-action)
+- [Lint AGENTS.md And CLAUDE.md Against The Repo For Dead Paths, Unknown Commands, And Oversize Files](https://github.com/kumar-miskin/driftcheck)
 
 #### Security
 

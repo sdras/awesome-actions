@@ -67,6 +67,7 @@ Tool actions for your workflow.
 - [actions/download-artifact](https://github.com/actions/download-artifact) - Download artifacts from your build.
 - [actions/cache](https://github.com/actions/cache) - Cache dependencies and build outputs in GitHub Actions.
 - [actions/github-script](https://github.com/actions/github-script) - Write a script for GitHub API and the workflow contexts.
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families via REST API and MCP.
 
 #### Actions for GitHub Automation
 

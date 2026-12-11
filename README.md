@@ -265,6 +265,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 
 #### Testing
 
+- [RevenueGuard Link Auditor: Detect broken 404s, soft-404 Out-of-Stock SKUs, and stripped affiliate parameters](https://github.com/toxicdreamsnederland/revenueguard-link-auditor)
 - [Run Tests through Puppeteer, the Headless Chrome Node API](https://github.com/ianwalter/puppeteer)
 - [xUnit Slack Reporter: Sends summary of tests from xUnit reports to a Slack channel](https://github.com/ivanklee86/xunit-slack-reporter)
 - [Run codeception tests](https://github.com/joelwmale/codeception-action)
@@ -279,6 +280,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 
 #### Linting
 
+- [DynoNode PR Guard: Check HTML for WCAG 2.2 AA accessibility issues and SSRF-safe broken links](https://github.com/toxicdreamsnederland/dynonode-pr-guard-action)
 - [PHP Coding Standards Fixer Action](https://github.com/OskarStark/php-cs-fixer-ga)
 - [Runs Hadolint against a Dockerfile within a repository](https://github.com/burdzwastaken/hadolint-action)
 - [Run ESLint, with reviewdog output on the PR](https://github.com/reviewdog/action-eslint)

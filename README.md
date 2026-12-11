@@ -549,6 +549,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 ### Fun
 
 - [Add equivalent of a like button in your README](https://github.com/ariary/Readme-Like-Button) - Visualize community approval on some part of your readme (can be used as a poll).
+- [Codling](https://github.com/BryanB-Dev/codling) - Pixel fish for your profile README that grows with your contributions and starves if you stop.
 
 ### Cheat Sheet
 

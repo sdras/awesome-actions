@@ -545,6 +545,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 
 - [Find and automatically fix typos and grammar issues in your code](https://github.com/sobolevn/misspell-fixer-action)
 - [Translation](https://github.com/fabasoad/translation-action) - Translate text from any language to any language.
+- [Locale Proof for Game Localization JSON](https://github.com/vova12345678910/locale-proof-game-string-check)
 
 ### Fun
 

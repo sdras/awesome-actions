@@ -322,6 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+- [StackGuard](https://github.com/oriancy/stackguard) - Local-first, zero-egress security linter for MCP server configs, Docker Compose, n8n workflows, nginx, Caddy, and Traefik with SARIF 2.1.0 output.
 
 #### Code Coverage
 

@@ -262,6 +262,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GraphQL Inspector Action](https://github.com/kamilkisiela/graphql-inspector)
 - [PowerShell static analysis with PSScriptAnalyzer](https://github.com/devblackops/github-action-psscriptanalyzer)
 - [Run tfsec, with reviewdog output on the PR](https://github.com/reviewdog/action-tfsec)
+- [Dexmond Gate Action](https://github.com/Dexmond-Technologies/dexmond-gate-action) - MIT deterministic static security gate for PostgreSQL/Supabase RLS migrations, secrets, and MCP 2025-06-18 tool definitions with SARIF 2.1.0 output
 
 #### Testing
 

@@ -255,6 +255,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Get latest SemVer and branch name given a search string](https://github.com/jessicalostinspace/github-action-get-regex-branch)
 - [Cut Release Branch](https://github.com/jessicalostinspace/cut-release-action) - Cuts a release branch given a branch prefix and optional semantic version.
 - [Increment Semantic Version](https://github.com/christian-draeger/increment-semantic-version) - Bump a given semantic version (SemVer), depending on given release type.
+- [Docker Hub Semantic Release](https://github.com/timo-reymann/dockerhub-semantic-release-gh-action) - Version with semantic-release and publish images to Docker Hub.
 
 ### Static Analysis
 

@@ -322,6 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+- [OfflineCSV PII & Secret Guard](https://github.com/QiJi11/offlinecsv-pii-guard-action) - Zero-dependency CI scanner for leaked credit cards, IBANs, SSNs, and API keys.
 
 #### Code Coverage
 

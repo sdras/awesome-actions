@@ -540,6 +540,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 ### Networking
 
 - [Setup ZeroTier](https://github.com/zerotier/github-action) - Connect your runner to a ZeroTier network.
+- [Static IP Proxy Check](https://github.com/GitShayan/static-ip-proxy-action) - Route later steps through a fixed-IP HTTPS, HTTP or SOCKS5 proxy and fail early if the outbound IP is wrong.
 
 ### Localization
 

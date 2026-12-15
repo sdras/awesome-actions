@@ -536,6 +536,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 ### Database
 
 - [Setup Cassandra Schema](https://github.com/fabasoad/setup-cassandra-action) - Running scripts from the provided folder on top of Cassandra cluster.
+- [Verify Synthetic SQLite, Pairwise API, and JSON Schema Fixtures](https://github.com/aertas77/datasimula-test-fixtures) - Check SQLite foreign keys, 2-way pairwise flag coverage, JSON Schema negative pointers, and UTC telemetry cadence.
 
 ### Networking
 

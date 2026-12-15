@@ -5,6 +5,7 @@
 </p>
 
 # Awesome Actions [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [<!--lint ignore no-dead-urls-->![GitHub Actions status | sdras/awesome-actions](https://github.com/sdras/awesome-actions/workflows/Lint%20Awesome%20List/badge.svg)](https://github.com/sdras/awesome-actions/actions?workflow=Lint+Awesome+List)
+- [SQL Migration Safety Gate](https://github.com/leijiexuray-art/sql-migration-safety-gate-action) - Zero-dependency PostgreSQL migration lock-risk & zero-downtime CI gate.
 
 > A curated list of awesome things related to GitHub Actions.
 

@@ -322,7 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
-
+- [TimeCodeSecurity](https://github.com/kushigaur3103-svg/timecs-action) - Offline Python SAST with cross-file taint tracking, reachable SCA, secrets scanning, and SARIF 2.1.0 output.
 #### Code Coverage
 
 - [Scan code with SonarCloud](https://github.com/sonarsource/sonarcloud-github-action)

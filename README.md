@@ -276,6 +276,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Detect Flaky Tests with BuildPulse](https://github.com/Workshop64/buildpulse-action)
 - [Display Inline Code Annotations for Jest Tests](https://github.com/IgnusG/jest-report-action)
 - [Run Julia tests](https://github.com/julia-actions/julia-runtest)
+- [evalvcr Agent & MCP Eval](https://github.com/marketplace/actions/evalvcr-agent-mcp-eval) - Deterministic offline VCR cassette replay and security evaluation runner for AI agents and MCP servers with SARIF 2.1.0 output.
 
 #### Linting
 

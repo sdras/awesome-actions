@@ -378,6 +378,8 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Pull Request Stats](https://github.com/flowwer-dev/pull-request-stats) -  Print relevant stats about reviewers.
 - [Pull Request Description Enforcer](https://github.com/derkinderfietsen/pr-description-enforcer) - Enforces description on pull requests.
 
+- [AI PR Reviewer BYOK](https://github.com/mubarak-saeed/ai-pr-reviewer) - Zero-server AI pull request reviews with your own Gemini, OpenAI, or Anthropic key, posting a summary and inline suggested changes.
+
 ### GitHub Pages
 
 - [Deploy a Zola site to GitHub Pages](https://github.com/shalzz/zola-deploy-action)

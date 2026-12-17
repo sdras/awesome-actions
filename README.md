@@ -343,6 +343,8 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Continuous Benchmarking and Benchmark Visualization for Go](https://github.com/bobheadxi/gobenchdata)
 - [Size Limit Action](https://github.com/andresz1/size-limit-action) - Comments cost comparison of your JS in PRs and rejects them if limit is exceeded.
 - [Check bundlephobia](https://github.com/carlesnunez/check-my-bundlephobia) - Comments new and modified package size according to bundlephobia.io website and rejects PR on threshold surpassed.
+- [Website Health Check](https://github.com/wiks-sq/site-health-action) - Fails or warns CI on missing security headers, expiring TLS certificates and broken redirects. No dependencies.
+- [AI Crawler Readiness Check](https://github.com/wiks-sq/ai-crawler-check-action) - Warns when a site blocks AI crawlers in robots.txt, ships a broken `llms.txt` or hides pages with `noindex`.
 
 ### Pull Requests
 

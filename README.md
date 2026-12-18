@@ -377,6 +377,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Annotate a GitHub Pull Request Based on a Checkstyle XML-Report](https://github.com/staabm/annotate-pull-request-from-checkstyle)
 - [Pull Request Stats](https://github.com/flowwer-dev/pull-request-stats) -  Print relevant stats about reviewers.
 - [Pull Request Description Enforcer](https://github.com/derkinderfietsen/pr-description-enforcer) - Enforces description on pull requests.
+- [AI Code Review with ReviewRouter](https://github.com/777genius/review-router-ai) - Free-to-start, self-hostable AI reviews, up to 9.5x faster and 14.7x fewer tokens (upstream OpenCodeReview benchmark), with a dashboard for memory, skills, MCP and stats.
 
 ### GitHub Pages
 

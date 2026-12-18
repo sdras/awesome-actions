@@ -322,6 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+- [DiffVise AI Patch Gate](https://github.com/PastLiiight/diffvise-ai-patch-gate-action) - Offline pre-commit and PR gate for leaked secrets, permissive RLS, swallowed errors, and typosquatted packages with SARIF output.
 
 #### Code Coverage
 

@@ -536,6 +536,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 ### Database
 
 - [Setup Cassandra Schema](https://github.com/fabasoad/setup-cassandra-action) - Running scripts from the provided folder on top of Cassandra cluster.
+- [DDLWatch Postgres Migration Gate](https://github.com/borean-dev/ddlwatch) - Lint PostgreSQL SQL migrations for table-locking DDL and annotate PRs with safe expand-and-contract rewrites.
 
 ### Networking
 

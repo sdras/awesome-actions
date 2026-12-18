@@ -498,6 +498,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GitHub Action for sending Stack Overflow posts to Slack](https://github.com/logankilpatrick/StackOverflowBot)
 - [Assume AWS role](https://github.com/nordcloud/aws-assume-role/)
 - [Generate Custom Response using JSONbin](https://github.com/fabasoad/jsonbin-action)
+- [JiraPipe - Jira & JSM Cloud Sync](https://github.com/theoaklabs/jirapipe) - Zero-egress action syncing Jira & JSM Cloud (issues, initial field history, SLAs) to Postgres, S3/Parquet, BigQuery, or Snowflake.
 
 ### Frontend Tools
 

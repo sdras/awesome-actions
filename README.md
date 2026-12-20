@@ -248,6 +248,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Highlight New NPM Dependencies](https://github.com/hiwelo/new-dependencies-action) - Comments on pull requests newly added NPM dependencies information.
 - [Cache NPM Dependencies](https://github.com/c-hive/gha-npm-cache)
 - [Cache Yarn Dependencies](https://github.com/c-hive/gha-yarn-cache)
+- [DepRadar](https://github.com/getnib/depradar) - Weekly dependency risk, GHSA security-advisory and repository-health digest written to REPORT.md and feed.json.
 
 #### Semantic Versioning
 

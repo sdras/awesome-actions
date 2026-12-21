@@ -256,6 +256,8 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Cut Release Branch](https://github.com/jessicalostinspace/cut-release-action) - Cuts a release branch given a branch prefix and optional semantic version.
 - [Increment Semantic Version](https://github.com/christian-draeger/increment-semantic-version) - Bump a given semantic version (SemVer), depending on given release type.
 
+- [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager) - Run Claude Code and other coding agents in parallel inside isolated VMs on macOS and Windows, dispatched from one prompt.
+
 ### Static Analysis
 
 - [PHPStan Static code analyzer Action](https://github.com/OskarStark/phpstan-ga)

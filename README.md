@@ -262,6 +262,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GraphQL Inspector Action](https://github.com/kamilkisiela/graphql-inspector)
 - [PowerShell static analysis with PSScriptAnalyzer](https://github.com/devblackops/github-action-psscriptanalyzer)
 - [Run tfsec, with reviewdog output on the PR](https://github.com/reviewdog/action-tfsec)
+- [ContextExpiry](https://github.com/nishitha1818/context-expiry) - Lints AI agent instruction files (AGENTS.md, CLAUDE.md, Cursor rules) for expired rules, dead paths and conflicting directives.
 
 #### Testing
 

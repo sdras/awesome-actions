@@ -543,6 +543,8 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 
 ### Localization
 
+- [mohmad-dev/rtlguard](https://github.com/mohmad-dev/rtlguard) - Lint RTL/bidi and i18n issues (physical Tailwind classes, missing `dir`, broken Arabic text) in Next.js/React and Laravel Blade.
+
 - [Find and automatically fix typos and grammar issues in your code](https://github.com/sobolevn/misspell-fixer-action)
 - [Translation](https://github.com/fabasoad/translation-action) - Translate text from any language to any language.
 

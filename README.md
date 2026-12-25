@@ -1,3 +1,4 @@
+
 <p align="center">
   <br>
     <img src="awesome-actions.png" width="150"/>
@@ -542,6 +543,8 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Setup ZeroTier](https://github.com/zerotier/github-action) - Connect your runner to a ZeroTier network.
 
 ### Localization
+
+- [mohmad-dev/rtlguard](https://github.com/mohmad-dev/rtlguard) - Lint RTL/bidi and i18n issues (physical Tailwind classes, missing `dir`, broken Arabic text) in Next.js/React and Laravel Blade.
 
 - [Find and automatically fix typos and grammar issues in your code](https://github.com/sobolevn/misspell-fixer-action)
 - [Translation](https://github.com/fabasoad/translation-action) - Translate text from any language to any language.

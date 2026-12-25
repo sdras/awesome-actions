@@ -232,6 +232,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Minisauras](https://github.com/TeamTigers/minisauras) -  Pulls all the JavaScript and CSS files from your base branch, minify them and creates a pull-request with a new branch.
 - [Website to GIF](https://github.com/PabloLec/website-to-gif) - Turn any webpage into a GIF to display on your README, docs, etc.
 - [Interactive Inputs - Runtime workflow inputs](https://github.com/boasiHQ/interactive-inputs) - Add dynamic inputs at runtime for your GitHub Actions workflows
+- [CitedMetrics AI Citation Readiness Check](https://github.com/kingymon1/citedmetrics-check) - Audits RFC-9309 robots.txt rules across 16 AI crawlers, SSR HTML parity, and commercial JSON-LD schema.
 
 #### Environments
 

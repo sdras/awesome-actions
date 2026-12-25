@@ -262,6 +262,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GraphQL Inspector Action](https://github.com/kamilkisiela/graphql-inspector)
 - [PowerShell static analysis with PSScriptAnalyzer](https://github.com/devblackops/github-action-psscriptanalyzer)
 - [Run tfsec, with reviewdog output on the PR](https://github.com/reviewdog/action-tfsec)
+- [AgentSEO Guard Static HTML Audit](https://github.com/applecore2002-sketch/agentseo-guard-action) - Zero-dependency Node 20 GitHub Action that checks static HTML canonicals, Open Graph tags, JSON-LD, robots.txt, and llms.txt on PRs without Puppeteer.
 
 #### Testing
 

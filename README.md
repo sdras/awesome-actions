@@ -545,6 +545,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 
 - [Find and automatically fix typos and grammar issues in your code](https://github.com/sobolevn/misspell-fixer-action)
 - [Translation](https://github.com/fabasoad/translation-action) - Translate text from any language to any language.
+- [Routara JSON Translate](https://github.com/36412749-collab/json-translate-action) - Translate JSON locale files and check key paths and placeholders.
 
 ### Fun
 

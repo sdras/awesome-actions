@@ -322,6 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+- [Zero-Egress Compliance Gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed offline CI/CD gate for secret scanning, GDPR PII checks, and EU DORA/NIS2/ISO 27001 policy rules with zero external egress.
 
 #### Code Coverage
 

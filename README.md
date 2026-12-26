@@ -262,6 +262,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GraphQL Inspector Action](https://github.com/kamilkisiela/graphql-inspector)
 - [PowerShell static analysis with PSScriptAnalyzer](https://github.com/devblackops/github-action-psscriptanalyzer)
 - [Run tfsec, with reviewdog output on the PR](https://github.com/reviewdog/action-tfsec)
+- [EOL Watch: flags deprecated npm packages and end-of-life runtimes from your lockfile, with dates from endoflife.date](https://github.com/kimoribot/eol-watch-action)
 
 #### Testing
 

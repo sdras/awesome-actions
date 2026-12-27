@@ -276,6 +276,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Detect Flaky Tests with BuildPulse](https://github.com/Workshop64/buildpulse-action)
 - [Display Inline Code Annotations for Jest Tests](https://github.com/IgnusG/jest-report-action)
 - [Run Julia tests](https://github.com/julia-actions/julia-runtest)
+- [Chunk Fold](https://github.com/Balanov/chunk-fold) - Groups repeated test failures from Jest, Vitest, pytest and JUnit reports in a workflow step.
 
 #### Linting
 

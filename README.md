@@ -498,6 +498,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GitHub Action for sending Stack Overflow posts to Slack](https://github.com/logankilpatrick/StackOverflowBot)
 - [Assume AWS role](https://github.com/nordcloud/aws-assume-role/)
 - [Generate Custom Response using JSONbin](https://github.com/fabasoad/jsonbin-action)
+- [SolveLang](https://www.solve-lang.com/) - Per-second GitHub Actions Linux runners (10-second minimum), free CI Bill Check for rounding waste, and merge governance that runs on your own runners.
 
 ### Frontend Tools
 

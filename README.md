@@ -523,6 +523,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 
 ### Build
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - GitHub Action and CLI that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI checks, and CI release validation.
 - [run-cmake](https://github.com/lukka/run-cmake) - Multi platform action to build C/C++ software with [CMake](https://cmake.org) and [Ninja](https://ninja-build.org/).
 - [run-vcpkg](https://github.com/lukka/run-vcpkg) - Multi platform action to build and install C/C++ dependencies with [vcpkg](https://github.com/microsoft/vcpkg).
 - [Build Go applications for multiplatform](https://github.com/izumin5210/action-go-crossbuild)

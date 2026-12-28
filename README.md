@@ -322,6 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+- [Domain Email & AI Search Audit](https://github.com/timothee1981/domain-audit-starter) - Audit a domain's email authentication (SPF, DKIM, DMARC, BIMI, MTA-STS) and AI search crawler readiness (robots.txt, llms.txt) in CI with Markdown step summaries.
 
 #### Code Coverage
 

@@ -322,6 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+- [OpenAPI Security CI Gate](https://github.com/NeuramanceHQ/openapi-security-ci-gate) - Zero-dependency OpenAPI 3.x and Swagger 2.0 OWASP API security linter and SARIF 2.1.0 CI gate backed by a 0-import Wasm64 formal kernel.
 
 #### Code Coverage
 

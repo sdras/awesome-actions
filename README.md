@@ -322,6 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+- [JEV Perspective & Video Safety Gate CI/CD Actions](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp/releases/tag/v1.0.0) - Zero-key GitHub Actions and GitLab CI content-safety gate with Perspective API compatibility shim.
 
 #### Code Coverage
 

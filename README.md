@@ -536,6 +536,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 ### Database
 
 - [Setup Cassandra Schema](https://github.com/fabasoad/setup-cassandra-action) - Running scripts from the provided folder on top of Cassandra cluster.
+- [Migrator Database Migrations](https://github.com/lukaszbudnik/migrator) - Run single-schema and multi-tenant database migrations for Postgres, MySQL, SQL Server, and MongoDB.
 
 ### Networking
 

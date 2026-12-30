@@ -43,7 +43,7 @@ Actions are triggered by GitHub platform events directly in a repo and run on-de
 - [Official Site](https://github.com/features/actions)
 - [Official Documentation](https://help.github.com/en/actions)
 - [Official Actions organization](https://github.com/actions)
-  - [actions/virtual-environments](https://github.com/actions/virtual-environments) - GitHub Actions virtual environments.
+  - [actions/runner-images](https://github.com/actions/runner-images) - Find GitHub-hosted runner labels and the software included in each image.
   - [actions/runner](https://github.com/actions/runner) - The Runner for GitHub Actions.
 - [GitHub Blog Announcement](https://github.blog/2018-10-17-action-demos/)
 

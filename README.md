@@ -277,6 +277,8 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Display Inline Code Annotations for Jest Tests](https://github.com/IgnusG/jest-report-action)
 - [Run Julia tests](https://github.com/julia-actions/julia-runtest)
 
+- [BloodClot Test Report Triage](https://github.com/z99wE/BloodClot) - Offline triage of JUnit, Go, Vitest and Playwright test reports: failure groups, baseline diffs, ordered retry reconciliation and CI policy gates.
+
 #### Linting
 
 - [PHP Coding Standards Fixer Action](https://github.com/OskarStark/php-cs-fixer-ga)

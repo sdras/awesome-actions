@@ -437,6 +437,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Publish npm (pre)releases](https://github.com/epeli/npm-release/)
 - [Deploy a static site to Surge.sh](https://github.com/yavisht/deploy-via-surge.sh-github-action-template)
 - [GitHub Action for GoReleaser, a release automation tool for Go projects](https://github.com/goreleaser/goreleaser-action)
+- [BloodSugar Release](https://github.com/z99wE/BloodSugar) - Release automation for Blood programs: one tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers, as a reusable workflow or standalone action.
 - [FTP Deploy Action, Deploys a GitHub project to a FTP server using GitHub actions](https://github.com/SamKirkland/FTP-Deploy-Action)
 - [Publish Article to Dev.to](https://github.com/tylerauerbeck/publish-to-dev.to-action)
 - [Action For Semantic Release](https://github.com/cycjimmy/semantic-release-action)

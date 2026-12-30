@@ -11,6 +11,7 @@
 Actions are triggered by GitHub platform events directly in a repo and run on-demand workflows either on Linux, Windows or macOS virtual machines or inside a container in response. With GitHub Actions you can automate your workflow from idea to production.
 
 ## Contents
+- [z99wE/bloodvessel-action](https://github.com/z99wE/bloodvessel-action) - GitHub Action wrapping BloodVessel to verify OCI image artifacts/layers by SHA-256 digest + size in CI.
 
 - [Official Resources](#official-resources)
   - [Workflow Examples](#workflow-examples)
@@ -570,3 +571,5 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Getting the Gist of GitHub Actions](https://gist.github.com/br3ndonland/f9c753eb27381f97336aa21b8d932be6)
 
 > Please don't hesitate to make a PR if you have more resources to share. Check out [contributing.md](contributing.md) for more information.
+
+- [z99wE/bloodvessel-action](https://github.com/z99wE/bloodvessel-action) - GitHub Action wrapping BloodVessel to verify OCI image artifacts/layers by SHA-256 digest + size in CI.

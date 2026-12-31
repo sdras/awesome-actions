@@ -343,6 +343,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Continuous Benchmarking and Benchmark Visualization for Go](https://github.com/bobheadxi/gobenchdata)
 - [Size Limit Action](https://github.com/andresz1/size-limit-action) - Comments cost comparison of your JS in PRs and rejects them if limit is exceeded.
 - [Check bundlephobia](https://github.com/carlesnunez/check-my-bundlephobia) - Comments new and modified package size according to bundlephobia.io website and rejects PR on threshold surpassed.
+- [Dr. AIbolit Website Checkup](https://github.com/IgorBushman/draibolit-check) - Runs a 1-minute Playwright Chromium post-deploy audit for speed, JS errors, mobile layout, security headers, and leaked frontend secret keys.
 
 ### Pull Requests
 

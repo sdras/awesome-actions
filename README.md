@@ -322,6 +322,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Snyk Test Action](https://github.com/snyk/actions)
 - [Manage Your GitHub Actions Secrets With A Simple CLI](https://github.com/unfor19/githubsecrets)
 - [SecretHub](https://github.com/secrethub/actions) - Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+- [EnvDrift Guard](https://github.com/zma-petterzhang/envdrift-guard-action) - Zero-dependency check for .env drift, masked secret leaks, and unsafe production debug flags.
 
 #### Code Coverage
 

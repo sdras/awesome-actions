@@ -487,6 +487,8 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Generate terraform documentation](https://github.com/Dirrk/terraform-docs) - Uses terraform-docs to generate docs for terraform modules.
 - [An example of using Terraform to validate and apply GitHub administration](https://github.com/asgharlabs/github-terraform/tree/master/.github/workflows)
 
+- [Deploy HTML5/WebGL Games to Duomika](https://github.com/duomika-ai/duomika-deploy-action)
+
 ### External Services
 
 - [Use a Jenkinsfile](https://github.com/jonico/jenkinsfile-runner-github-actions)

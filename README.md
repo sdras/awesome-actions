@@ -262,6 +262,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GraphQL Inspector Action](https://github.com/kamilkisiela/graphql-inspector)
 - [PowerShell static analysis with PSScriptAnalyzer](https://github.com/devblackops/github-action-psscriptanalyzer)
 - [Run tfsec, with reviewdog output on the PR](https://github.com/reviewdog/action-tfsec)
+- [WCAG PSBAR Drift Guard](https://github.com/cairnscale/wcag-psbar-drift-action) - Audit static HTML against WCAG 2.2 AA, UK PSBAR 2018 and EU EAA rules with baseline diffing and SHA-256 receipts.
 
 #### Testing
 
@@ -343,6 +344,8 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [Continuous Benchmarking and Benchmark Visualization for Go](https://github.com/bobheadxi/gobenchdata)
 - [Size Limit Action](https://github.com/andresz1/size-limit-action) - Comments cost comparison of your JS in PRs and rejects them if limit is exceeded.
 - [Check bundlephobia](https://github.com/carlesnunez/check-my-bundlephobia) - Comments new and modified package size according to bundlephobia.io website and rejects PR on threshold surpassed.
+- [Cron Heartbeat Guard](https://github.com/cairnscale/cron-heartbeat-guard-action) - Verify cron, backup, billing sync and ETL heartbeat freshness against interval plus grace windows with SHA-256 receipts.
+- [Cloud FinOps Egress Guard](https://github.com/cairnscale/cloud-finops-egress-guard-action) - Flag AWS and Cloudflare egress spikes, unattached EBS/EIPs and stale snapshots with SARIF and SHA-256 receipts.
 
 ### Pull Requests
 

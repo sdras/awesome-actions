@@ -262,6 +262,7 @@ Set up your GitHub Actions workflow with a specific version of your programming 
 - [GraphQL Inspector Action](https://github.com/kamilkisiela/graphql-inspector)
 - [PowerShell static analysis with PSScriptAnalyzer](https://github.com/devblackops/github-action-psscriptanalyzer)
 - [Run tfsec, with reviewdog output on the PR](https://github.com/reviewdog/action-tfsec)
+- [Presencis Audit — Zero-Egress Local PQC, IAM, Firewall, SBOM, and Secret Audit With SARIF 2.1.0](https://github.com/Presencis-com/audit-action)
 
 #### Testing
 
